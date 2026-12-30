@@ -17,7 +17,6 @@ let
     pkgs.kde-material-you-colors
     ps.libsass
     ps.loguru
-    ps."material-color-utilities"
     ps.materialyoucolor
     ps.numpy
     ps.pillow
